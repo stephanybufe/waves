@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)file:///C:/Users/b22556/Downloads/wave_energy_explorer_6th_grade_science_lab.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wave Energy Explorer | 6th Grade Science Lab</title>
+    <!-- Load Tailwind CSS for clean, modern, responsive styling -->
+    <script src="./Wave Energy Explorer _ 6th Grade Science Lab_files/saved_resource"></script>
+    <!-- Load Google Fonts: Fredoka for friendly headings & Nunito for crisp readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Wave Energy Explorer _ 6th Grade Science Lab_files/css2" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Fredoka', 'sans-serif'],
+                        sans: ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        lab: {
+                            bg: '#f0f7ff',
+                            card: '#ffffff',
+                            blue: '#0284c7',
+                            teal: '#0d9488',
+                            amber: '#f59e0b',
+                            coral: '#f43f5e',
+                            purple: '#7c3aed',
+                            navy: '#0f172a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 50%, #fefce8 100%);
+            min-height: 100vh;
+            color: #1e293b;
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        /* Smooth 3D Flip Card Effect for Vocabulary Tab */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.25rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Custom Range Sliders */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 10px;
+            border-radius: 999px;
+            background: #cbd5e1;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #0284c7;
+            cursor: pointer;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+
+        /* Subtle bounce animation */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-float {
+            animation: floatSlow 3s ease-in-out infinite;
+        }
+
+        /* Tab active transition */
+        .tab-btn {
+            transition: all 0.2s ease;
+        }
+        .tab-btn.active {
+            background-color: #0284c7;
+            color: white;
+            box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
+            transform: translateY(-2px);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Nunito, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-3{height:0.75rem}.h-4{height:1rem}.h-60{height:15rem}.h-64{height:16rem}.h-full{height:100%}.h-56{height:14rem}.h-8{height:2rem}.min-h-\[240px\]{min-height:240px}.min-h-\[64px\]{min-height:64px}.w-12{width:3rem}.w-4{width:1rem}.w-full{width:100%}.w-8{width:2rem}.min-w-\[600px\]{min-width:600px}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-3\.5{gap:0.875rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(226 232 240 / var(--tw-divide-opacity, 1))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-tl-2xl{border-top-left-radius:1rem}.rounded-tr-2xl{border-top-right-radius:1rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b-2{border-bottom-width:2px}.border-b-4{border-bottom-width:4px}.border-t-2{border-top-width:2px}.border-b{border-bottom-width:1px}.border-dashed{border-style:dashed}.border-amber-100{--tw-border-opacity:1;border-color:rgb(254 243 199 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-orange-200{--tw-border-opacity:1;border-color:rgb(254 215 170 / var(--tw-border-opacity, 1))}.border-purple-100{--tw-border-opacity:1;border-color:rgb(243 232 255 / var(--tw-border-opacity, 1))}.border-purple-200{--tw-border-opacity:1;border-color:rgb(233 213 255 / var(--tw-border-opacity, 1))}.border-purple-300{--tw-border-opacity:1;border-color:rgb(216 180 254 / var(--tw-border-opacity, 1))}.border-sky-100{--tw-border-opacity:1;border-color:rgb(224 242 254 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-sky-300{--tw-border-opacity:1;border-color:rgb(125 211 252 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-300{--tw-border-opacity:1;border-color:rgb(94 234 212 / var(--tw-border-opacity, 1))}.border-cyan-200{--tw-border-opacity:1;border-color:rgb(165 243 252 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-orange-50{--tw-bg-opacity:1;background-color:rgb(255 247 237 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-purple-50\/90{background-color:rgb(250 245 255 / 0.9)}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.bg-sky-100\/70{background-color:rgb(224 242 254 / 0.7)}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-50\/40{background-color:rgb(240 249 255 / 0.4)}.bg-sky-50\/70{background-color:rgb(240 249 255 / 0.7)}.bg-sky-50\/90{background-color:rgb(240 249 255 / 0.9)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241 / var(--tw-bg-opacity, 1))}.bg-teal-100\/70{background-color:rgb(204 251 241 / 0.7)}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/40{background-color:rgb(240 253 250 / 0.4)}.bg-teal-50\/90{background-color:rgb(240 253 250 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-cyan-50{--tw-bg-opacity:1;background-color:rgb(236 254 255 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-slate-800\/90{background-color:rgb(30 41 59 / 0.9)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-sky-500{--tw-gradient-from:#0ea5e9 var(--tw-gradient-from-position);--tw-gradient-to:rgb(14 165 233 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-800{--tw-gradient-from:#1e293b var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 41 59 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-emerald-500{--tw-gradient-to:#10b981 var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.p-1\.5{padding:0.375rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-2{padding:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-12{padding-bottom:3rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.pb-2{padding-bottom:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-6xl{font-size:3.75rem;line-height:1}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-orange-700{--tw-text-opacity:1;color:rgb(194 65 12 / var(--tw-text-opacity, 1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206 / var(--tw-text-opacity, 1))}.text-purple-900{--tw-text-opacity:1;color:rgb(88 28 135 / var(--tw-text-opacity, 1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-cyan-600{--tw-text-opacity:1;color:rgb(8 145 178 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.decoration-amber-400{-webkit-text-decoration-color:#fbbf24;text-decoration-color:#fbbf24}.decoration-2{text-decoration-thickness:2px}.accent-orange-500{accent-color:#f97316}.accent-sky-600{accent-color:#0284c7}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:border-purple-500:hover{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.hover\:border-sky-500:hover{--tw-border-opacity:1;border-color:rgb(14 165 233 / var(--tw-border-opacity, 1))}.hover\:border-teal-500:hover{--tw-border-opacity:1;border-color:rgb(20 184 166 / var(--tw-border-opacity, 1))}.hover\:border-sky-400:hover{--tw-border-opacity:1;border-color:rgb(56 189 248 / var(--tw-border-opacity, 1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-600:hover{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-100:hover{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-700:hover{--tw-bg-opacity:1;background-color:rgb(3 105 161 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-50\/60:hover{background-color:rgb(240 249 255 / 0.6)}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:h-64{height:16rem}.sm\:h-72{height:18rem}.sm\:flex-none{flex:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:flex-col{flex-direction:column}}</style></head>
+<body class="pb-12">
+
+    <!-- Top Header Banner -->
+    <header class="bg-white/90 backdrop-blur-md border-b-4 border-sky-200 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 sm:py-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                <!-- Brand / Title -->
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-500 to-teal-500 flex items-center justify-center text-white text-2xl shadow-md animate-float">
+                        🌊
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-wider bg-amber-100 text-amber-800 rounded-full">6th Grade Science Lab</span>
+                        </div>
+                        <h1 class="text-xl sm:text-2xl font-bold text-slate-800 tracking-tight">Wave Energy Explorer</h1>
+                    </div>
+                </div>
+
+                <!-- Key Golden Rule Pill -->
+                <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl px-4 py-2 flex items-center gap-2.5">
+                    <span class="text-xl">💡</span>
+                    <p class="text-xs sm:text-sm font-bold text-sky-900">
+                        <span class="text-sky-600 uppercase">Golden Rule:</span> Waves transfer <span class="underline decoration-amber-400 decoration-2">ENERGY</span>, not matter!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="grid grid-cols-2 lg:grid-cols-4 gap-2 mt-4" aria-label="Lab Sections">
+                <button onclick="switchTab('simulator')" id="tab-btn-simulator" class="tab-btn active flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl font-bold text-sm sm:text-base bg-slate-100 text-slate-700 hover:bg-sky-100">
+                    <span>🔬</span> <span>1. Wave Simulator</span>
+                </button>
+                <button onclick="switchTab('compare')" id="tab-btn-compare" class="tab-btn flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl font-bold text-sm sm:text-base bg-slate-100 text-slate-700 hover:bg-sky-100">
+                    <span>⚖️</span> <span>2. Compare &amp; Contrast</span>
+                </button>
+                <button onclick="switchTab('vocab')" id="tab-btn-vocab" class="tab-btn flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl font-bold text-sm sm:text-base bg-slate-100 text-slate-700 hover:bg-sky-100">
+                    <span>🗂️</span> <span>3. Vocab &amp; Match</span>
+                </button>
+                <button onclick="switchTab('quiz')" id="tab-btn-quiz" class="tab-btn flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl font-bold text-sm sm:text-base bg-slate-100 text-slate-700 hover:bg-sky-100">
+                    <span>🏆</span> <span>4. Quick Check Quiz</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 mt-6">
+
+        <!-- ========================================================= -->
+        <!-- TAB 1: INTERACTIVE WAVE SIMULATOR                         -->
+        <!-- ========================================================= -->
+        <section id="section-simulator" class="space-y-6">
+            <!-- Intro Banner -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-md border-2 border-sky-100">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <h2 class="text-2xl font-bold text-slate-800">How Energy Moves Through Waves</h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-1">
+                            Watch the <span class="font-bold text-orange-600">highlighted orange particle</span> in each wave! Notice how energy travels from <span class="font-bold text-sky-700">Left ➔ Right</span>, while the particles only wiggle in place.
+                        </p>
+                    </div>
+                    <!-- Wave View Mode Toggle -->
+                    <div class="flex flex-wrap gap-2 bg-slate-100 p-1.5 rounded-2xl self-start">
+                        <button onclick="setSimView('both')" id="view-both" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-sky-700 shadow-sm transition">Both Waves</button>
+                        <button onclick="setSimView('transverse')" id="view-transverse" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition">Transverse Only</button>
+                        <button onclick="setSimView('longitudinal')" id="view-longitudinal" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition">Longitudinal Only</button>
+                    </div>
+                </div>
+
+                <!-- Simulation Interactive Controls Bar -->
+                <div class="mt-5 pt-5 border-t-2 border-slate-100 grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+                    <!-- Action Buttons -->
+                    <div class="lg:col-span-5 flex flex-wrap gap-2.5">
+                        <button onclick="togglePlay()" id="btn-play-pause" class="flex-1 sm:flex-none px-5 py-3 rounded-2xl font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md flex items-center justify-center gap-2 transition active:scale-95">
+                            <span id="play-icon">⏸️</span> <span id="play-text">Pause Wave</span>
+                        </button>
+                        <button onclick="triggerSinglePulse()" class="flex-1 sm:flex-none px-5 py-3 rounded-2xl font-bold text-white bg-amber-500 hover:bg-amber-600 shadow-md flex items-center justify-center gap-2 transition active:scale-95">
+                            <span>⚡</span> <span>Send Single Pulse</span>
+                        </button>
+                    </div>
+
+                    <!-- Sliders -->
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4 bg-sky-50/70 p-3.5 rounded-2xl border border-sky-100">
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold text-slate-700 mb-1">
+                                <span>🔊 Amplitude (Energy)</span>
+                                <span id="amp-val" class="text-sky-700">Medium</span>
+                            </div>
+                            <input type="range" id="slider-amp" min="15" max="55" value="36" class="w-full" oninput="updateSimParams()">
+                            <p id="amp-hint" class="text-[11px] font-semibold text-slate-500 mt-1">Taller wave = More energy!</p>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-extrabold text-slate-700 mb-1">
+                                <span>〰️ Frequency / Speed</span>
+                                <span id="freq-val" class="text-teal-700">Normal</span>
+                            </div>
+                            <input type="range" id="slider-freq" min="1" max="5" step="0.5" value="2.5" class="w-full" oninput="updateSimParams()">
+                            <p id="freq-hint" class="text-[11px] font-semibold text-slate-500 mt-1">Medium wavelength</p>
+                        </div>
+                    </div>
+
+                    <!-- Toggles -->
+                    <div class="lg:col-span-2 flex lg:flex-col justify-between gap-2 bg-slate-50 p-3 rounded-2xl border border-slate-200">
+                        <label class="flex items-center gap-2 cursor-pointer text-xs font-bold text-slate-700">
+                            <input type="checkbox" id="toggle-labels" checked="" onchange="drawOnceIfPaused()" class="w-4 h-4 accent-sky-600 rounded">
+                            <span>Show Vocab Labels</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer text-xs font-bold text-slate-700">
+                            <input type="checkbox" id="toggle-tracker" checked="" onchange="drawOnceIfPaused()" class="w-4 h-4 accent-orange-500 rounded">
+                            <span>Track 1 Particle</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Canvases Container -->
+            <div id="sim-canvases-wrapper" class="grid grid-cols-1 gap-6">
+                
+                <!-- 1. TRANSVERSE WAVE CARD -->
+                <div id="card-transverse" class="bg-white rounded-3xl p-5 shadow-md border-2 border-sky-200">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-2.5">
+                            <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 font-extrabold text-xs uppercase tracking-wide">Type A</span>
+                            <h3 class="text-xl font-bold text-slate-800">Transverse Wave <span class="text-sm font-semibold text-slate-500">(Ocean Wave / Shaking a Rope)</span></h3>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold">
+                            <span class="px-3 py-1 rounded-xl bg-blue-50 text-blue-700 border border-blue-200">Energy: Left ➔ Right</span>
+                            <span class="px-3 py-1 rounded-xl bg-orange-50 text-orange-700 border border-orange-200">Particles: Up ↕ Down (Perpendicular)</span>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Canvas Container -->
+                    <div class="relative w-full h-64 sm:h-72 bg-slate-900 rounded-2xl overflow-hidden border-2 border-slate-800 shadow-inner">
+                        <canvas id="canvas-transverse" class="w-full h-full block" width="1675" height="444"></canvas>
+                    </div>
+
+                    <div class="mt-3 bg-sky-50 rounded-2xl p-3.5 flex items-start gap-3 text-xs sm:text-sm text-slate-700">
+                        <span class="text-lg">🦆</span>
+                        <p><strong>Look closely at the orange duck/bead:</strong> It only moves <strong>UP and DOWN</strong> along the dashed vertical line! Even though the wave energy travels across the screen to the right, the duck never travels across the water.</p>
+                    </div>
+                </div>
+
+                <!-- 2. LONGITUDINAL WAVE CARD -->
+                <div id="card-longitudinal" class="bg-white rounded-3xl p-5 shadow-md border-2 border-teal-200">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex items-center gap-2.5">
+                            <span class="px-3 py-1 rounded-full bg-teal-100 text-teal-800 font-extrabold text-xs uppercase tracking-wide">Type B</span>
+                            <h3 class="text-xl font-bold text-slate-800">Longitudinal Wave <span class="text-sm font-semibold text-slate-500">(Sound Wave / Pushing a Slinky)</span></h3>
+                        </div>
+                        <div class="flex items-center gap-3 text-xs font-bold">
+                            <span class="px-3 py-1 rounded-xl bg-blue-50 text-blue-700 border border-blue-200">Energy: Left ➔ Right</span>
+                            <span class="px-3 py-1 rounded-xl bg-orange-50 text-orange-700 border border-orange-200">Particles: Back ↔ Forth (Parallel)</span>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Canvas Container -->
+                    <div class="relative w-full h-60 sm:h-64 bg-slate-900 rounded-2xl overflow-hidden border-2 border-slate-800 shadow-inner">
+                        <canvas id="canvas-longitudinal" class="w-full h-full block" width="1675" height="393"></canvas>
+                    </div>
+
+                    <div class="mt-3 bg-teal-50 rounded-2xl p-3.5 flex items-start gap-3 text-xs sm:text-sm text-slate-700">
+                        <span class="text-lg">🔊</span>
+                        <p><strong>Look closely at the orange coil:</strong> It bumps <strong>BACK and FORTH</strong> along the dashed horizontal line! When coils squish together, that's a <strong>Compression</strong>. When they spread apart, that's a <strong>Rarefaction</strong>.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 2: INTERACTIVE COMPARE & CONTRAST (VENN SORT)         -->
+        <!-- ========================================================= -->
+        <section id="section-compare" class="hidden space-y-6">
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-md border-2 border-purple-100">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-2xl font-bold text-slate-800">Venn Diagram Wave Challenge</h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-1">
+                            Click a property card below to select it, then click the matching zone in the Venn Diagram (or drag &amp; drop)!
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-2xl bg-purple-50 border border-purple-200 text-purple-900 font-extrabold text-sm">
+                            Sorted: <span id="venn-score">0</span> / 9
+                        </div>
+                        <button onclick="resetVenn()" class="px-4 py-2 rounded-2xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm transition">
+                            🔄 Reset
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Feedback Banner -->
+                <div id="venn-feedback" class="mt-4 hidden rounded-2xl p-3.5 font-bold text-sm flex items-center gap-2 transition-all"></div>
+
+                <!-- Property Cards Deck -->
+                <div class="mt-5">
+                    <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-2">Step 1: Pick a Clue Card</p>
+                    <div id="venn-deck" class="flex flex-wrap gap-2.5 min-h-[64px] p-3 bg-slate-50 rounded-2xl border-2 border-dashed border-slate-300"><div id="card-v6" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Causes particles to vibrate around a rest spot</div><div id="card-v1" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Particles move perpendicular (up &amp; down)</div><div id="card-v2" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Has crests (tops) and troughs (bottoms)</div><div id="card-v8" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Has compressions and rarefactions</div><div id="card-v9" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Sound waves &amp; pushed Slinkys are examples</div><div id="card-v3" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Light waves &amp; ocean ripples are examples</div><div id="card-v4" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Transfers energy without moving matter permanently</div><div id="card-v7" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Particles move parallel (back &amp; forth)</div><div id="card-v5" draggable="true" class="px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none">Has wavelength, frequency, and amplitude</div></div>
+                </div>
+
+                <!-- Step 2: 3-Column Interactive Venn Zones -->
+                <p class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mt-6 mb-2">Step 2: Place Card into the Right Wave Zone</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    
+                    <!-- Zone 1: Transverse Only -->
+                    <div onclick="placeInZone('transverse')" ondragover="allowDrop(event)" ondrop="dropInZone(event, 'transverse')" class="cursor-pointer rounded-3xl bg-sky-50/90 border-4 border-sky-300 hover:border-sky-500 p-4 min-h-[240px] flex flex-col transition shadow-sm">
+                        <div class="text-center pb-3 border-b-2 border-sky-200">
+                            <span class="text-2xl">〰️</span>
+                            <h3 class="font-bold text-lg text-sky-900">Transverse Waves Only</h3>
+                            <p class="text-xs font-semibold text-sky-700">Up &amp; Down Motion</p>
+                        </div>
+                        <div id="zone-transverse" class="mt-3 space-y-2 flex-1"></div>
+                    </div>
+
+                    <!-- Zone 2: Both Waves -->
+                    <div onclick="placeInZone('both')" ondragover="allowDrop(event)" ondrop="dropInZone(event, 'both')" class="cursor-pointer rounded-3xl bg-purple-50/90 border-4 border-purple-300 hover:border-purple-500 p-4 min-h-[240px] flex flex-col transition shadow-sm">
+                        <div class="text-center pb-3 border-b-2 border-purple-200">
+                            <span class="text-2xl">🤝</span>
+                            <h3 class="font-bold text-lg text-purple-900">BOTH Wave Types</h3>
+                            <p class="text-xs font-semibold text-purple-700">What They Have in Common</p>
+                        </div>
+                        <div id="zone-both" class="mt-3 space-y-2 flex-1"></div>
+                    </div>
+
+                    <!-- Zone 3: Longitudinal Only -->
+                    <div onclick="placeInZone('longitudinal')" ondragover="allowDrop(event)" ondrop="dropInZone(event, 'longitudinal')" class="cursor-pointer rounded-3xl bg-teal-50/90 border-4 border-teal-300 hover:border-teal-500 p-4 min-h-[240px] flex flex-col transition shadow-sm">
+                        <div class="text-center pb-3 border-b-2 border-teal-200">
+                            <span class="text-2xl">🪗</span>
+                            <h3 class="font-bold text-lg text-teal-900">Longitudinal Waves Only</h3>
+                            <p class="text-xs font-semibold text-teal-700">Back &amp; Forth Motion</p>
+                        </div>
+                        <div id="zone-longitudinal" class="mt-3 space-y-2 flex-1"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Quick Reference Comparison Cheat Sheet Table -->
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-md border-2 border-slate-100 overflow-x-auto">
+                <h3 class="text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span>📋</span> Side-by-Side Wave Cheat Sheet
+                </h3>
+                <table class="w-full text-left border-collapse min-w-[600px]">
+                    <thead>
+                        <tr class="bg-slate-100 text-slate-700 text-sm">
+                            <th class="p-3.5 rounded-tl-2xl font-extrabold">Feature</th>
+                            <th class="p-3.5 font-extrabold text-sky-800 bg-sky-100/70">Transverse Wave</th>
+                            <th class="p-3.5 rounded-tr-2xl font-extrabold text-teal-800 bg-teal-100/70">Longitudinal Wave</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-sm">
+                        <tr>
+                            <td class="p-3.5 font-bold text-slate-800">Particle Movement</td>
+                            <td class="p-3.5 bg-sky-50/40"><strong>Perpendicular</strong> (Up &amp; Down / Right angles to wave energy)</td>
+                            <td class="p-3.5 bg-teal-50/40"><strong>Parallel</strong> (Back &amp; Forth in the same direction as wave energy)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3.5 font-bold text-slate-800">Main Wave Parts</td>
+                            <td class="p-3.5 bg-sky-50/40"><strong>Crest</strong> (highest point) &amp; <strong>Trough</strong> (lowest point)</td>
+                            <td class="p-3.5 bg-teal-50/40"><strong>Compression</strong> (squished together) &amp; <strong>Rarefaction</strong> (spread apart)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3.5 font-bold text-slate-800">Needs a Medium?</td>
+                            <td class="p-3.5 bg-sky-50/40">Some do (water, rope), but <strong>Light waves</strong> can travel through empty space!</td>
+                            <td class="p-3.5 bg-teal-50/40"><strong>Always needs a medium</strong> (solid, liquid, or gas—cannot travel in space!)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3.5 font-bold text-slate-800">Real-World Examples</td>
+                            <td class="p-3.5 bg-sky-50/40">Ocean ripples, shaking a jump rope, light waves, stadium crowd wave</td>
+                            <td class="p-3.5 bg-teal-50/40">Sound waves, pushing a Slinky, earthquake P-waves</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 3: VOCABULARY FLASHCARDS & MATCHING MINI-GAME         -->
+        <!-- ========================================================= -->
+        <section id="section-vocab" class="hidden space-y-6">
+            
+            <!-- Sub-navigation for Vocab -->
+            <div class="bg-white rounded-3xl p-5 shadow-md border-2 border-amber-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-bold text-slate-800">Wave Vocabulary Lab</h2>
+                    <p class="text-slate-600 text-sm">Click any flashcard to flip it over, or test your memory in the Match Game!</p>
+                </div>
+                <div class="flex gap-2 bg-amber-50 p-1.5 rounded-2xl self-start">
+                    <button onclick="setVocabMode('cards')" id="btn-vocab-cards" class="px-4 py-2 rounded-xl font-bold text-sm bg-amber-500 text-white shadow-sm transition">
+                        🃏 Flip Flashcards (12)
+                    </button>
+                    <button onclick="setVocabMode('match')" id="btn-vocab-match" class="px-4 py-2 rounded-xl font-bold text-sm text-amber-900 hover:bg-amber-100 transition">
+                        🎯 Speed Match Game
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mode A: 12 Interactive Flip Flashcards -->
+            <div id="vocab-cards-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-sky-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-sky-50">🌊</span>
+                            <h3 class="text-xl font-bold text-slate-800">Wave</h3>
+                            <span class="mt-3 text-xs font-extrabold text-sky-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Wave</span>
+                                    <span>🌊</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">A repeating disturbance that transfers energy from place to place without carrying matter permanently.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Ripples spreading across a pond.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-amber-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-amber-50">⚡</span>
+                            <h3 class="text-xl font-bold text-slate-800">Energy</h3>
+                            <span class="mt-3 text-xs font-extrabold text-amber-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Energy</span>
+                                    <span>⚡</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The ability to do work or cause change. Waves carry energy forward!</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Loud sound waves vibrating a window.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-teal-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-teal-50">🧱</span>
+                            <h3 class="text-xl font-bold text-slate-800">Medium</h3>
+                            <span class="mt-3 text-xs font-extrabold text-teal-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Medium</span>
+                                    <span>🧱</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The matter (solid, liquid, or gas) that a wave travels through.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Air for sound waves, water for ocean waves.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-sky-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-sky-50">〰️</span>
+                            <h3 class="text-xl font-bold text-slate-800">Transverse Wave</h3>
+                            <span class="mt-3 text-xs font-extrabold text-sky-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Transverse Wave</span>
+                                    <span>〰️</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">A wave where particles move perpendicular (up &amp; down) to the direction energy travels.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Shaking a jump rope up and down.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-teal-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-teal-50">🪗</span>
+                            <h3 class="text-xl font-bold text-slate-800">Longitudinal Wave</h3>
+                            <span class="mt-3 text-xs font-extrabold text-teal-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Longitudinal Wave</span>
+                                    <span>🪗</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">A wave where particles move parallel (back &amp; forth) in the same direction energy travels.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Sound waves traveling through air.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-indigo-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-indigo-50">⛰️</span>
+                            <h3 class="text-xl font-bold text-slate-800">Crest</h3>
+                            <span class="mt-3 text-xs font-extrabold text-indigo-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Crest</span>
+                                    <span>⛰️</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The highest point (peak) of a transverse wave.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: The very top of an ocean wave.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-purple-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-purple-50">🕳️</span>
+                            <h3 class="text-xl font-bold text-slate-800">Trough</h3>
+                            <span class="mt-3 text-xs font-extrabold text-purple-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Trough</span>
+                                    <span>🕳️</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The lowest point (valley) of a transverse wave.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: The dip between two ocean waves.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-emerald-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-emerald-50">📏</span>
+                            <h3 class="text-xl font-bold text-slate-800">Amplitude</h3>
+                            <span class="mt-3 text-xs font-extrabold text-emerald-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Amplitude</span>
+                                    <span>📏</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The height of a wave from its rest position to a crest. Shows how much energy the wave has!</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: A giant tsunami has huge amplitude.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-rose-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-rose-50">↔️</span>
+                            <h3 class="text-xl font-bold text-slate-800">Wavelength</h3>
+                            <span class="mt-3 text-xs font-extrabold text-rose-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Wavelength</span>
+                                    <span>↔️</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The distance from one crest to the next crest (or one compression to the next).</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Measuring from peak to peak.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-orange-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-orange-50">🤏</span>
+                            <h3 class="text-xl font-bold text-slate-800">Compression</h3>
+                            <span class="mt-3 text-xs font-extrabold text-orange-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Compression</span>
+                                    <span>🤏</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The part of a longitudinal wave where particles are squished close together.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Bunched-up coils in a Slinky.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-cyan-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-cyan-50">👐</span>
+                            <h3 class="text-xl font-bold text-slate-800">Rarefaction</h3>
+                            <span class="mt-3 text-xs font-extrabold text-cyan-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Rarefaction</span>
+                                    <span>👐</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The part of a longitudinal wave where particles are spread far apart.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: Stretched-out coils in a Slinky.</p>
+                        </div>
+                    </div>
+                </div><div class="flip-card h-56 cursor-pointer perspective-1000">
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-amber-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-amber-50">⏱️</span>
+                            <h3 class="text-xl font-bold text-slate-800">Frequency</h3>
+                            <span class="mt-3 text-xs font-extrabold text-amber-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">Frequency</span>
+                                    <span>⏱️</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">The number of complete waves that pass a point in one second.</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">Example: High-pitched sounds have high frequency.</p>
+                        </div>
+                    </div>
+                </div></div>
+
+            <!-- Mode B: Vocabulary Matching Mini-Game -->
+            <div id="vocab-match-container" class="hidden bg-white rounded-3xl p-6 shadow-md border-2 border-amber-200">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b-2 border-slate-100">
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800">Match the Term to its Definition!</h3>
+                        <p class="text-sm text-slate-600">Tap a <strong>Vocabulary Word</strong> on the left, then tap its matching <strong>Meaning</strong> on the right.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="px-4 py-2 rounded-2xl bg-emerald-100 text-emerald-900 font-extrabold text-sm">
+                            Matches: <span id="match-score">0</span> / 6
+                        </span>
+                        <button onclick="initMatchGame()" class="px-4 py-2 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm shadow transition">
+                            🔀 New Round
+                        </button>
+                    </div>
+                </div>
+
+                <div id="match-feedback" class="hidden mb-4 p-3 rounded-2xl font-bold text-sm text-center"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Terms Column -->
+                    <div class="space-y-3">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-sky-700">1. Science Terms</h4>
+                        <div id="match-terms-list" class="space-y-2.5"></div>
+                    </div>
+                    <!-- Definitions Column -->
+                    <div class="space-y-3">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-purple-700">2. Kid-Friendly Definitions</h4>
+                        <div id="match-defs-list" class="space-y-2.5"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- TAB 4: 6TH GRADE QUICK CHECK QUIZ                         -->
+        <!-- ========================================================= -->
+        <section id="section-quiz" class="hidden">
+            <div class="max-w-3xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-md border-2 border-emerald-100">
+                
+                <!-- Quiz Header -->
+                <div class="flex items-center justify-between pb-4 border-b-2 border-slate-100">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-600">6th Grade Checkpoint</span>
+                        <h2 class="text-2xl font-bold text-slate-800">Wave Mastery Quiz</h2>
+                    </div>
+                    <div id="quiz-progress-badge" class="px-4 py-2 rounded-2xl bg-sky-50 border border-sky-200 font-extrabold text-sky-800 text-sm">Question 1 of 6</div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="w-full h-3 bg-slate-100 rounded-full mt-4 overflow-hidden">
+                    <div id="quiz-progress-bar" class="h-full bg-gradient-to-r from-sky-500 to-emerald-500 transition-all duration-300" style="width: 16.6667%;"></div>
+                </div>
+
+                <!-- Active Question Area -->
+                <div id="quiz-question-box" class="mt-6">
+                    <div id="quiz-visual-cue" class="inline-block text-4xl mb-3 p-3 bg-sky-50 rounded-2xl">🦆</div>
+                    <h3 id="quiz-question-text" class="text-xl font-bold text-slate-800 leading-snug">A rubber duck is floating in a wave pool. When a wave passes by, what happens to the duck?</h3>
+
+                    <!-- Options List -->
+                    <div id="quiz-options" class="mt-5 space-y-3"><button id="qopt-0" class="w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 hover:bg-sky-50/60 font-bold text-slate-700 flex items-center gap-3.5 transition">
+                    <span class="w-8 h-8 rounded-xl bg-slate-100 text-slate-700 font-extrabold flex items-center justify-center shrink-0">A</span>
+                    <span>It rides the wave all the way to the other side of the pool.</span>
+                </button><button id="qopt-1" class="w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 hover:bg-sky-50/60 font-bold text-slate-700 flex items-center gap-3.5 transition">
+                    <span class="w-8 h-8 rounded-xl bg-slate-100 text-slate-700 font-extrabold flex items-center justify-center shrink-0">B</span>
+                    <span>It bobs UP and DOWN in place because the wave transfers energy, not matter.</span>
+                </button><button id="qopt-2" class="w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 hover:bg-sky-50/60 font-bold text-slate-700 flex items-center gap-3.5 transition">
+                    <span class="w-8 h-8 rounded-xl bg-slate-100 text-slate-700 font-extrabold flex items-center justify-center shrink-0">C</span>
+                    <span>It sinks to the bottom of the pool.</span>
+                </button><button id="qopt-3" class="w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 hover:bg-sky-50/60 font-bold text-slate-700 flex items-center gap-3.5 transition">
+                    <span class="w-8 h-8 rounded-xl bg-slate-100 text-slate-700 font-extrabold flex items-center justify-center shrink-0">D</span>
+                    <span>It moves backward against the wave.</span>
+                </button></div>
+
+                    <!-- Instant Explanation Box -->
+                    <div id="quiz-explanation" class="hidden mt-5 p-4 rounded-2xl border-2 text-sm leading-relaxed"></div>
+
+                    <!-- Next Button -->
+                    <div class="mt-6 flex justify-end">
+                        <button id="quiz-next-btn" onclick="nextQuestion()" class="hidden px-6 py-3 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-bold shadow-md transition">
+                            Next Question ➔
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Final Results Screen -->
+                <div id="quiz-results-box" class="hidden text-center py-6 space-y-4">
+                    <div id="quiz-trophy" class="text-6xl animate-bounce">🏆</div>
+                    <h3 class="text-3xl font-bold text-slate-800">Lab Complete!</h3>
+                    <p id="quiz-final-score-text" class="text-xl font-extrabold text-sky-700">You scored 6 out of 6!</p>
+                    <p id="quiz-final-message" class="text-slate-600 max-w-md mx-auto">
+                        Awesome job! You understand how energy moves through transverse and longitudinal waves without carrying matter along with it.
+                    </p>
+                    <div class="pt-4">
+                        <button onclick="restartQuiz()" class="px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow-md transition">
+                            🔄 Retake Quiz
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT LOGIC                                          -->
+    <!-- ========================================================= -->
+    <script>
+        /* -----------------------------------------------------------
+           1. NAVIGATION & TAB SWITCHING
+        ----------------------------------------------------------- */
+        function switchTab(tabName) {
+            const tabs = ['simulator', 'compare', 'vocab', 'quiz'];
+            tabs.forEach(t => {
+                const sec = document.getElementById(`section-${t}`);
+                const btn = document.getElementById(`tab-btn-${t}`);
+                if (t === tabName) {
+                    sec.classList.remove('hidden');
+                    btn.classList.add('active');
+                } else {
+                    sec.classList.add('hidden');
+                    btn.classList.remove('active');
+                }
+            });
+
+            // Resize canvases properly if switching back to simulator
+            if (tabName === 'simulator') {
+                resizeCanvases();
+                drawOnceIfPaused();
+            }
+        }
+
+        /* -----------------------------------------------------------
+           2. INTERACTIVE HTML5 WAVE SIMULATOR
+        ----------------------------------------------------------- */
+        const tCanvas = document.getElementById('canvas-transverse');
+        const tCtx = tCanvas.getContext('2d');
+        const lCanvas = document.getElementById('canvas-longitudinal');
+        const lCtx = lCanvas.getContext('2d');
+
+        let isPlaying = true;
+        let simTime = 0;
+        let amplitude = 36;      // Wave height / displacement
+        let frequency = 2.5;     // Wave frequency
+        let pulseMode = false;   // Single pulse mode toggle
+        let pulseX = -100;       // Position of single pulse
+
+        function resizeCanvases() {
+            [tCanvas, lCanvas].forEach(canvas => {
+                if (!canvas || canvas.offsetParent === null) return;
+                const rect = canvas.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                canvas.width = rect.width * dpr;
+                canvas.height = rect.height * dpr;
+                const ctx = canvas.getContext('2d');
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            });
+        }
+
+        function setSimView(mode) {
+            const cardT = document.getElementById('card-transverse');
+            const cardL = document.getElementById('card-longitudinal');
+            const btns = ['both', 'transverse', 'longitudinal'];
+
+            btns.forEach(b => {
+                const el = document.getElementById(`view-${b}`);
+                if (b === mode) {
+                    el.className = "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-sky-700 shadow-sm transition";
+                } else {
+                    el.className = "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:text-slate-900 transition";
+                }
+            });
+
+            if (mode === 'both') {
+                cardT.classList.remove('hidden');
+                cardL.classList.remove('hidden');
+            } else if (mode === 'transverse') {
+                cardT.classList.remove('hidden');
+                cardL.classList.add('hidden');
+            } else {
+                cardT.classList.add('hidden');
+                cardL.classList.remove('hidden');
+            }
+
+            setTimeout(() => {
+                resizeCanvases();
+                drawOnceIfPaused();
+            }, 20);
+        }
+
+        function togglePlay() {
+            isPlaying = !isPlaying;
+            document.getElementById('play-icon').textContent = isPlaying ? '⏸️' : '▶️';
+            document.getElementById('play-text').textContent = isPlaying ? 'Pause Wave' : 'Play Wave';
+        }
+
+        function triggerSinglePulse() {
+            pulseMode = true;
+            pulseX = 30;
+            if (!isPlaying) {
+                togglePlay();
+            }
+        }
+
+        function updateSimParams() {
+            amplitude = parseFloat(document.getElementById('slider-amp').value);
+            frequency = parseFloat(document.getElementById('slider-freq').value);
+
+            // Kid-friendly Amplitude readout
+            const ampLabel = document.getElementById('amp-val');
+            const ampHint = document.getElementById('amp-hint');
+            if (amplitude < 26) {
+                ampLabel.textContent = "Low";
+                ampHint.textContent = "Small wave = Less energy";
+            } else if (amplitude <= 44) {
+                ampLabel.textContent = "Medium";
+                ampHint.textContent = "Taller wave = More energy!";
+            } else {
+                ampLabel.textContent = "High ⚡";
+                ampHint.textContent = "Huge wave = Lots of energy!";
+            }
+
+            // Kid-friendly Frequency readout
+            const freqLabel = document.getElementById('freq-val');
+            const freqHint = document.getElementById('freq-hint');
+            if (frequency < 2) {
+                freqLabel.textContent = "Slow";
+                freqHint.textContent = "Fewer waves = Long wavelength";
+            } else if (frequency <= 3.5) {
+                freqLabel.textContent = "Normal";
+                freqHint.textContent = "Medium wavelength";
+            } else {
+                freqLabel.textContent = "Fast 〰️";
+                freqHint.textContent = "More waves = Short wavelength";
+            }
+
+            drawOnceIfPaused();
+        }
+
+        function drawOnceIfPaused() {
+            if (!isPlaying) {
+                renderTransverse();
+                renderLongitudinal();
+            }
+        }
+
+        // Helper: Calculate wave displacement at x
+        function getWaveY(x, width) {
+            const wavelengthPx = Math.max(130, 420 / (frequency * 0.55));
+            const k = (2 * Math.PI) / wavelengthPx;
+
+            if (pulseMode) {
+                // Gaussian bell pulse traveling right
+                const dist = x - pulseX;
+                const sigma = 42;
+                return -amplitude * 1.15 * Math.exp(-(dist * dist) / (2 * sigma * sigma));
+            } else {
+                return -amplitude * Math.sin(k * x - simTime * (frequency * 1.4));
+            }
+        }
+
+        // Draw Helper Arrow
+        function drawArrow(ctx, fromX, fromY, toX, toY, color, label) {
+            const headlen = 9;
+            const dx = toX - fromX;
+            const dy = toY - fromY;
+            const angle = Math.atan2(dy, dx);
+
+            ctx.save();
+            ctx.strokeStyle = color;
+            ctx.fillStyle = color;
+            ctx.lineWidth = 2.5;
+
+            ctx.beginPath();
+            ctx.moveTo(fromX, fromY);
+            ctx.lineTo(toX, toY);
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.moveTo(toX, toY);
+            ctx.lineTo(toX - headlen * Math.cos(angle - Math.PI / 6), toY - headlen * Math.sin(angle - Math.PI / 6));
+            ctx.lineTo(toX - headlen * Math.cos(angle + Math.PI / 6), toY - headlen * Math.sin(angle + Math.PI / 6));
+            ctx.closePath();
+            ctx.fill();
+
+            if (label) {
+                ctx.font = "bold 12px Nunito, sans-serif";
+                ctx.fillText(label, Math.min(fromX, toX), Math.min(fromY, toY) - 8);
+            }
+            ctx.restore();
+        }
+
+        function renderTransverse() {
+            if (tCanvas.offsetParent === null) return;
+            const w = tCanvas.getBoundingClientRect().width;
+            const h = tCanvas.getBoundingClientRect().height;
+            const midY = h * 0.54;
+
+            const showLabels = document.getElementById('toggle-labels').checked;
+            const showTracker = document.getElementById('toggle-tracker').checked;
+
+            tCtx.clearRect(0, 0, w, h);
+
+            // Background subtle grid
+            tCtx.strokeStyle = "rgba(148, 163, 184, 0.12)";
+            tCtx.lineWidth = 1;
+            for (let gx = 0; gx < w; gx += 40) {
+                tCtx.beginPath(); tCtx.moveTo(gx, 0); tCtx.lineTo(gx, h); tCtx.stroke();
+            }
+
+            // Resting Equilibrium Line
+            tCtx.save();
+            tCtx.setLineDash([6, 6]);
+            tCtx.strokeStyle = "rgba(148, 163, 184, 0.45)";
+            tCtx.lineWidth = 1.5;
+            tCtx.beginPath();
+            tCtx.moveTo(20, midY);
+            tCtx.lineTo(w - 20, midY);
+            tCtx.stroke();
+            tCtx.restore();
+
+            if (showLabels) {
+                tCtx.fillStyle = "#94a3b8";
+                tCtx.font = "bold 11px Nunito, sans-serif";
+                tCtx.fillText("Rest Position", 24, midY - 6);
+
+                // Top Energy Direction Arrow
+                drawArrow(tCtx, 28, 26, 175, 26, "#38bdf8", "Direction of Energy (Left ➔ Right)");
+            }
+
+            // Draw the continuous rope / wave line
+            tCtx.beginPath();
+            tCtx.strokeStyle = "#38bdf8";
+            tCtx.lineWidth = 4;
+            for (let x = 25; x <= w - 25; x += 3) {
+                const y = midY + getWaveY(x, w);
+                if (x === 25) tCtx.moveTo(x, y);
+                else tCtx.lineTo(x, y);
+            }
+            tCtx.stroke();
+
+            // Draw individual particles along the rope
+            const spacing = 22;
+            const trackedIndex = Math.floor((w * 0.36) / spacing);
+            let idx = 0;
+
+            let crestPt = null;
+            let troughPt = null;
+            let secondCrestPt = null;
+
+            for (let x = 30; x <= w - 30; x += spacing) {
+                const dy = getWaveY(x, w);
+                const y = midY + dy;
+
+                // Track peak (crest) and valley (trough) for labels
+                if (!pulseMode && x > 80 && x < w - 80) {
+                    if (dy < -amplitude * 0.92 && !crestPt) {
+                        crestPt = { x, y };
+                    } else if (crestPt && x - crestPt.x > 90 && dy < -amplitude * 0.92 && !secondCrestPt) {
+                        secondCrestPt = { x, y };
+                    }
+                    if (dy > amplitude * 0.92 && !troughPt) {
+                        troughPt = { x, y };
+                    }
+                }
+
+                const isTracked = showTracker && (idx === trackedIndex);
+
+                if (isTracked) {
+                    // Vertical dashed guide rail showing particle ONLY moves Up & Down
+                    tCtx.save();
+                    tCtx.setLineDash([4, 4]);
+                    tCtx.strokeStyle = "#fb923c";
+                    tCtx.lineWidth = 2;
+                    tCtx.beginPath();
+                    tCtx.moveTo(x, midY - 68);
+                    tCtx.lineTo(x, midY + 68);
+                    tCtx.stroke();
+                    tCtx.restore();
+
+                    // Glowing Orange Particle (Duck / Bead)
+                    tCtx.beginPath();
+                    tCtx.arc(x, y, 11, 0, Math.PI * 2);
+                    tCtx.fillStyle = "rgba(249, 115, 22, 0.35)";
+                    tCtx.fill();
+
+                    tCtx.beginPath();
+                    tCtx.arc(x, y, 7.5, 0, Math.PI * 2);
+                    tCtx.fillStyle = "#f97316";
+                    tCtx.fill();
+                    tCtx.strokeStyle = "#ffffff";
+                    tCtx.lineWidth = 2;
+                    tCtx.stroke();
+
+                    if (showLabels) {
+                        tCtx.fillStyle = "#fdba74";
+                        tCtx.font = "bold 11px Nunito, sans-serif";
+                        tCtx.fillText("↕ Moves Up & Down", x - 44, midY + 84);
+                    }
+                } else {
+                    tCtx.beginPath();
+                    tCtx.arc(x, y, 4.5, 0, Math.PI * 2);
+                    tCtx.fillStyle = "#bae6fd";
+                    tCtx.fill();
+                }
+                idx++;
+            }
+
+            // Draw Vocabulary Callouts (Crest, Trough, Amplitude, Wavelength)
+            if (showLabels && !pulseMode) {
+                tCtx.font = "bold 12px Nunito, sans-serif";
+
+                if (crestPt) {
+                    // Crest label
+                    tCtx.fillStyle = "#fde047";
+                    tCtx.fillText("★ CREST (Top)", crestPt.x - 36, crestPt.y - 14);
+
+                    // Amplitude bracket line from Rest Position to Crest
+                    tCtx.save();
+                    tCtx.strokeStyle = "#4ade80";
+                    tCtx.lineWidth = 2;
+                    tCtx.beginPath();
+                    tCtx.moveTo(crestPt.x, midY);
+                    tCtx.lineTo(crestPt.x, crestPt.y);
+                    tCtx.stroke();
+                    tCtx.fillStyle = "#4ade80";
+                    tCtx.fillText("Amplitude", crestPt.x + 6, (midY + crestPt.y) / 2 + 4);
+                    tCtx.restore();
+                }
+
+                if (troughPt) {
+                    tCtx.fillStyle = "#f472b6";
+                    tCtx.fillText("★ TROUGH (Bottom)", troughPt.x - 46, troughPt.y + 22);
+                }
+
+                if (crestPt && secondCrestPt) {
+                    const wy = Math.min(crestPt.y, secondCrestPt.y) - 30;
+                    if (wy > 38) {
+                        tCtx.save();
+                        tCtx.strokeStyle = "#c084fc";
+                        tCtx.lineWidth = 2;
+                        tCtx.beginPath();
+                        tCtx.moveTo(crestPt.x, wy);
+                        tCtx.lineTo(secondCrestPt.x, wy);
+                        tCtx.stroke();
+                        tCtx.fillStyle = "#e9d5ff";
+                        tCtx.fillText("↔ Wavelength", (crestPt.x + secondCrestPt.x) / 2 - 36, wy - 6);
+                        tCtx.restore();
+                    }
+                }
+            }
+        }
+
+        function renderLongitudinal() {
+            if (lCanvas.offsetParent === null) return;
+            const w = lCanvas.getBoundingClientRect().width;
+            const h = lCanvas.getBoundingClientRect().height;
+            const midY = h * 0.56;
+
+            const showLabels = document.getElementById('toggle-labels').checked;
+            const showTracker = document.getElementById('toggle-tracker').checked;
+
+            lCtx.clearRect(0, 0, w, h);
+
+            // Background grid
+            lCtx.strokeStyle = "rgba(148, 163, 184, 0.12)";
+            lCtx.lineWidth = 1;
+            for (let gx = 0; gx < w; gx += 40) {
+                lCtx.beginPath(); lCtx.moveTo(gx, 0); lCtx.lineTo(gx, h); lCtx.stroke();
+            }
+
+            if (showLabels) {
+                drawArrow(lCtx, 28, 26, 175, 26, "#2dd4bf", "Direction of Energy (Left ➔ Right)");
+            }
+
+            // Generate Slinky Coils / Air Particles
+            const numParticles = Math.floor((w - 60) / 14);
+            const spacing = (w - 60) / numParticles;
+            const trackedIdx = Math.floor(numParticles * 0.38);
+
+            const wavelengthPx = Math.max(130, 420 / (frequency * 0.55));
+            const k = (2 * Math.PI) / wavelengthPx;
+            const maxShift = amplitude * 0.48;
+
+            let compressionX = null;
+            let rarefactionX = null;
+
+            // Compute positions first
+            const positions = [];
+            for (let i = 0; i <= numParticles; i++) {
+                const baseX = 30 + i * spacing;
+                let shift = 0;
+                let derivative = 0;
+
+                if (pulseMode) {
+                    const dist = baseX - pulseX;
+                    const sigma = 38;
+                    shift = maxShift * 1.2 * Math.exp(-(dist * dist) / (2 * sigma * sigma));
+                } else {
+                    const phase = k * baseX - simTime * (frequency * 1.4);
+                    shift = maxShift * Math.sin(phase);
+                    // Negative cosine indicates compression (particles squeezing inward)
+                    derivative = Math.cos(phase);
+                }
+
+                const actualX = baseX + shift;
+                positions.push({ baseX, actualX, derivative });
+
+                if (!pulseMode && baseX > 90 && baseX < w - 90) {
+                    if (derivative < -0.92 && !compressionX) {
+                        compressionX = actualX;
+                    }
+                    if (derivative > 0.92 && !rarefactionX) {
+                        rarefactionX = actualX;
+                    }
+                }
+            }
+
+            // Draw Slinky Rings connecting particles
+            lCtx.strokeStyle = "rgba(45, 212, 191, 0.38)";
+            lCtx.lineWidth = 2;
+            for (let i = 0; i < positions.length; i++) {
+                const px = positions[i].actualX;
+                lCtx.beginPath();
+                lCtx.ellipse(px, midY, 6, 32, 0, 0, Math.PI * 2);
+                lCtx.stroke();
+            }
+
+            // Draw Particles & Highlighted Tracked Coil
+            for (let i = 0; i < positions.length; i++) {
+                const { baseX, actualX } = positions[i];
+                const isTracked = showTracker && (i === trackedIdx);
+
+                if (isTracked) {
+                    // Horizontal dashed track showing particle moves BACK & FORTH in place
+                    lCtx.save();
+                    lCtx.setLineDash([4, 4]);
+                    lCtx.strokeStyle = "#fb923c";
+                    lCtx.lineWidth = 2.5;
+                    lCtx.beginPath();
+                    lCtx.moveTo(baseX - 38, midY + 46);
+                    lCtx.lineTo(baseX + 38, midY + 46);
+                    lCtx.stroke();
+                    lCtx.restore();
+
+                    // Highlighted Slinky Ring
+                    lCtx.strokeStyle = "#f97316";
+                    lCtx.lineWidth = 3.5;
+                    lCtx.beginPath();
+                    lCtx.ellipse(actualX, midY, 7, 34, 0, 0, Math.PI * 2);
+                    lCtx.stroke();
+
+                    // Glowing Orange Bead on Ring
+                    lCtx.beginPath();
+                    lCtx.arc(actualX, midY, 8, 0, Math.PI * 2);
+                    lCtx.fillStyle = "#f97316";
+                    lCtx.fill();
+                    lCtx.strokeStyle = "#ffffff";
+                    lCtx.lineWidth = 2;
+                    lCtx.stroke();
+
+                    if (showLabels) {
+                        lCtx.fillStyle = "#fdba74";
+                        lCtx.font = "bold 11px Nunito, sans-serif";
+                        lCtx.fillText("↔ Moves Back & Forth", baseX - 55, midY + 64);
+                    }
+                } else {
+                    lCtx.beginPath();
+                    lCtx.arc(actualX, midY, 3.5, 0, Math.PI * 2);
+                    lCtx.fillStyle = "#99f6e4";
+                    lCtx.fill();
+                }
+            }
+
+            // Labels for Compression and Rarefaction
+            if (showLabels && !pulseMode) {
+                lCtx.font = "bold 12px Nunito, sans-serif";
+                if (compressionX) {
+                    lCtx.fillStyle = "#fde047";
+                    lCtx.fillText("⬇ COMPRESSION (Squished)", compressionX - 65, midY - 46);
+                }
+                if (rarefactionX) {
+                    lCtx.fillStyle = "#c084fc";
+                    lCtx.fillText("⬇ RAREFACTION (Spread Out)", rarefactionX - 70, midY - 46);
+                }
+            }
+        }
+
+        function animateLoop() {
+            if (isPlaying) {
+                simTime += 0.03;
+                if (pulseMode) {
+                    const w = tCanvas.getBoundingClientRect().width || 800;
+                    pulseX += 4.5 + frequency * 0.8;
+                    if (pulseX > w + 80) {
+                        pulseMode = false; // Return to continuous wave after pulse finishes
+                    }
+                }
+                renderTransverse();
+                renderLongitudinal();
+            }
+            requestAnimationFrame(animateLoop);
+        }
+
+        /* -----------------------------------------------------------
+           3. COMPARE & CONTRAST (INTERACTIVE VENN SORT)
+        ----------------------------------------------------------- */
+        const vennItems = [
+            { id: 'v1', text: "Particles move perpendicular (up & down)", zone: 'transverse' },
+            { id: 'v2', text: "Has crests (tops) and troughs (bottoms)", zone: 'transverse' },
+            { id: 'v3', text: "Light waves & ocean ripples are examples", zone: 'transverse' },
+            { id: 'v4', text: "Transfers energy without moving matter permanently", zone: 'both' },
+            { id: 'v5', text: "Has wavelength, frequency, and amplitude", zone: 'both' },
+            { id: 'v6', text: "Causes particles to vibrate around a rest spot", zone: 'both' },
+            { id: 'v7', text: "Particles move parallel (back & forth)", zone: 'longitudinal' },
+            { id: 'v8', text: "Has compressions and rarefactions", zone: 'longitudinal' },
+            { id: 'v9', text: "Sound waves & pushed Slinkys are examples", zone: 'longitudinal' }
+        ];
+
+        let selectedVennCardId = null;
+        let placedCount = 0;
+
+        function initVenn() {
+            const deck = document.getElementById('venn-deck');
+            deck.innerHTML = '';
+            document.getElementById('zone-transverse').innerHTML = '';
+            document.getElementById('zone-both').innerHTML = '';
+            document.getElementById('zone-longitudinal').innerHTML = '';
+            document.getElementById('venn-feedback').classList.add('hidden');
+            selectedVennCardId = null;
+            placedCount = 0;
+            document.getElementById('venn-score').textContent = '0';
+
+            // Shuffle cards
+            const shuffled = [...vennItems].sort(() => Math.random() - 0.5);
+
+            shuffled.forEach(item => {
+                const btn = document.createElement('div');
+                btn.id = `card-${item.id}`;
+                btn.draggable = true;
+                btn.textContent = item.text;
+                btn.className = "px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none";
+                
+                btn.onclick = () => selectVennCard(item.id);
+                btn.ondragstart = (e) => {
+                    selectedVennCardId = item.id;
+                    e.dataTransfer.setData("text/plain", item.id);
+                };
+
+                deck.appendChild(btn);
+            });
+        }
+
+        function selectVennCard(id) {
+            selectedVennCardId = id;
+            vennItems.forEach(item => {
+                const el = document.getElementById(`card-${item.id}`);
+                if (el && el.parentElement.id === 'venn-deck') {
+                    if (item.id === id) {
+                        el.className = "px-3.5 py-2.5 rounded-xl bg-purple-600 border-2 border-purple-700 text-white font-bold text-xs sm:text-sm cursor-pointer shadow-md scale-105 transition select-none";
+                    } else {
+                        el.className = "px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 hover:border-purple-500 text-slate-800 font-bold text-xs sm:text-sm cursor-pointer shadow-sm transition select-none";
+                    }
+                }
+            });
+        }
+
+        function allowDrop(ev) {
+            ev.preventDefault();
+        }
+
+        function dropInZone(ev, zoneName) {
+            ev.preventDefault();
+            const id = ev.dataTransfer.getData("text/plain") || selectedVennCardId;
+            if (id) {
+                selectedVennCardId = id;
+                placeInZone(zoneName);
+            }
+        }
+
+        function placeInZone(zoneName) {
+            const feedback = document.getElementById('venn-feedback');
+            if (!selectedVennCardId) {
+                feedback.className = "mt-4 rounded-2xl p-3.5 font-bold text-sm flex items-center gap-2 bg-amber-100 text-amber-900 border border-amber-300";
+                feedback.innerHTML = "<span>👆</span> First tap a clue card from the deck above, then tap where it belongs!";
+                feedback.classList.remove('hidden');
+                return;
+            }
+
+            const item = vennItems.find(i => i.id === selectedVennCardId);
+            const cardEl = document.getElementById(`card-${item.id}`);
+
+            if (item.zone === zoneName) {
+                // Correct placement!
+                cardEl.draggable = false;
+                cardEl.onclick = null;
+                cardEl.className = "p-2.5 rounded-xl bg-white/95 border-2 border-emerald-400 text-slate-800 font-bold text-xs sm:text-sm shadow-sm flex items-center gap-2";
+                cardEl.innerHTML = `<span class="text-emerald-600">✅</span> <span>${item.text}</span>`;
+                document.getElementById(`zone-${zoneName}`).appendChild(cardEl);
+
+                placedCount++;
+                document.getElementById('venn-score').textContent = placedCount;
+                selectedVennCardId = null;
+
+                if (placedCount === vennItems.length) {
+                    feedback.className = "mt-4 rounded-2xl p-4 font-bold text-sm flex items-center gap-2 bg-emerald-100 text-emerald-900 border-2 border-emerald-400";
+                    feedback.innerHTML = "<span>🎉</span> <span>Amazing! You sorted every wave property accurately!</span>";
+                } else {
+                    feedback.className = "mt-4 rounded-2xl p-3 font-bold text-sm flex items-center gap-2 bg-emerald-50 text-emerald-800 border border-emerald-200";
+                    feedback.innerHTML = "<span>🌟</span> <span>Spot on! Pick another card to keep going.</span>";
+                }
+                feedback.classList.remove('hidden');
+            } else {
+                // Encouraging hint!
+                let hint = "Try again! Think about how the particles move in that wave.";
+                if (item.zone === 'both') hint = "Hint: Does this apply to BOTH transverse and longitudinal waves?";
+                if (item.zone === 'transverse') hint = "Hint: Think about an up-and-down ocean wave!";
+                if (item.zone === 'longitudinal') hint = "Hint: Think about pushing a Slinky back and forth!";
+
+                feedback.className = "mt-4 rounded-2xl p-3 font-bold text-sm flex items-center gap-2 bg-rose-50 text-rose-800 border border-rose-200";
+                feedback.innerHTML = `<span>🤔</span> <span>Not quite! ${hint}</span>`;
+                feedback.classList.remove('hidden');
+            }
+        }
+
+        function resetVenn() {
+            initVenn();
+        }
+
+        /* -----------------------------------------------------------
+           4. VOCABULARY FLASHCARDS & SPEED MATCH GAME
+        ----------------------------------------------------------- */
+        const vocabData = [
+            { term: "Wave", icon: "🌊", color: "sky", def: "A repeating disturbance that transfers energy from place to place without carrying matter permanently.", ex: "Example: Ripples spreading across a pond." },
+            { term: "Energy", icon: "⚡", color: "amber", def: "The ability to do work or cause change. Waves carry energy forward!", ex: "Example: Loud sound waves vibrating a window." },
+            { term: "Medium", icon: "🧱", color: "teal", def: "The matter (solid, liquid, or gas) that a wave travels through.", ex: "Example: Air for sound waves, water for ocean waves." },
+            { term: "Transverse Wave", icon: "〰️", color: "sky", def: "A wave where particles move perpendicular (up & down) to the direction energy travels.", ex: "Example: Shaking a jump rope up and down." },
+            { term: "Longitudinal Wave", icon: "🪗", color: "teal", def: "A wave where particles move parallel (back & forth) in the same direction energy travels.", ex: "Example: Sound waves traveling through air." },
+            { term: "Crest", icon: "⛰️", color: "indigo", def: "The highest point (peak) of a transverse wave.", ex: "Example: The very top of an ocean wave." },
+            { term: "Trough", icon: "🕳️", color: "purple", def: "The lowest point (valley) of a transverse wave.", ex: "Example: The dip between two ocean waves." },
+            { term: "Amplitude", icon: "📏", color: "emerald", def: "The height of a wave from its rest position to a crest. Shows how much energy the wave has!", ex: "Example: A giant tsunami has huge amplitude." },
+            { term: "Wavelength", icon: "↔️", color: "rose", def: "The distance from one crest to the next crest (or one compression to the next).", ex: "Example: Measuring from peak to peak." },
+            { term: "Compression", icon: "🤏", color: "orange", def: "The part of a longitudinal wave where particles are squished close together.", ex: "Example: Bunched-up coils in a Slinky." },
+            { term: "Rarefaction", icon: "👐", color: "cyan", def: "The part of a longitudinal wave where particles are spread far apart.", ex: "Example: Stretched-out coils in a Slinky." },
+            { term: "Frequency", icon: "⏱️", color: "amber", def: "The number of complete waves that pass a point in one second.", ex: "Example: High-pitched sounds have high frequency." }
+        ];
+
+        function initFlashcards() {
+            const container = document.getElementById('vocab-cards-container');
+            container.innerHTML = '';
+
+            vocabData.forEach(item => {
+                const card = document.createElement('div');
+                card.className = "flip-card h-56 cursor-pointer perspective-1000";
+                card.onclick = () => card.classList.toggle('flipped');
+
+                card.innerHTML = `
+                    <div class="flip-card-inner shadow-md rounded-2xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white border-2 border-${item.color}-200 p-5 flex flex-col items-center justify-center text-center">
+                            <span class="text-4xl mb-3 p-3 rounded-2xl bg-${item.color}-50">${item.icon}</span>
+                            <h3 class="text-xl font-bold text-slate-800">${item.term}</h3>
+                            <span class="mt-3 text-xs font-extrabold text-${item.color}-600 uppercase tracking-wider">Tap to Flip ↻</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-slate-800 to-slate-900 text-white p-5 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                                    <span class="font-bold text-amber-300 text-sm">${item.term}</span>
+                                    <span>${item.icon}</span>
+                                </div>
+                                <p class="text-sm leading-relaxed text-slate-100 font-semibold">${item.def}</p>
+                            </div>
+                            <p class="text-xs text-sky-300 bg-slate-800/90 p-2 rounded-xl border border-slate-700">${item.ex}</p>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function setVocabMode(mode) {
+            const cardsEl = document.getElementById('vocab-cards-container');
+            const matchEl = document.getElementById('vocab-match-container');
+            const btnCards = document.getElementById('btn-vocab-cards');
+            const btnMatch = document.getElementById('btn-vocab-match');
+
+            if (mode === 'cards') {
+                cardsEl.classList.remove('hidden');
+                matchEl.classList.add('hidden');
+                btnCards.className = "px-4 py-2 rounded-xl font-bold text-sm bg-amber-500 text-white shadow-sm transition";
+                btnMatch.className = "px-4 py-2 rounded-xl font-bold text-sm text-amber-900 hover:bg-amber-100 transition";
+            } else {
+                cardsEl.classList.add('hidden');
+                matchEl.classList.remove('hidden');
+                btnMatch.className = "px-4 py-2 rounded-xl font-bold text-sm bg-amber-500 text-white shadow-sm transition";
+                btnCards.className = "px-4 py-2 rounded-xl font-bold text-sm text-amber-900 hover:bg-amber-100 transition";
+                initMatchGame();
+            }
+        }
+
+        // Speed Match Mini-Game Logic
+        let selectedTerm = null;
+        let matchedPairs = 0;
+
+        function initMatchGame() {
+            selectedTerm = null;
+            matchedPairs = 0;
+            document.getElementById('match-score').textContent = '0';
+            document.getElementById('match-feedback').classList.add('hidden');
+
+            // Pick 6 random vocab words
+            const subset = [...vocabData].sort(() => Math.random() - 0.5).slice(0, 6);
+            const shuffledDefs = [...subset].sort(() => Math.random() - 0.5);
+
+            const termsList = document.getElementById('match-terms-list');
+            const defsList = document.getElementById('match-defs-list');
+            termsList.innerHTML = '';
+            defsList.innerHTML = '';
+
+            subset.forEach(item => {
+                const btn = document.createElement('button');
+                btn.id = `mterm-${item.term}`;
+                btn.className = "w-full text-left p-3.5 rounded-2xl border-2 border-sky-200 bg-sky-50/60 hover:bg-sky-100 font-bold text-slate-800 flex items-center gap-3 transition";
+                btn.innerHTML = `<span class="text-xl">${item.icon}</span> <span>${item.term}</span>`;
+                btn.onclick = () => selectMatchTerm(item.term);
+                termsList.appendChild(btn);
+            });
+
+            shuffledDefs.forEach(item => {
+                const btn = document.createElement('button');
+                btn.id = `mdef-${item.term}`;
+                btn.className = "w-full text-left p-3.5 rounded-2xl border-2 border-purple-200 bg-purple-50/60 hover:bg-purple-100 font-semibold text-xs sm:text-sm text-slate-700 transition";
+                btn.textContent = item.def;
+                btn.onclick = () => selectMatchDef(item.term);
+                defsList.appendChild(btn);
+            });
+        }
+
+        function selectMatchTerm(term) {
+            const btn = document.getElementById(`mterm-${term}`);
+            if (btn.disabled) return;
+
+            selectedTerm = term;
+            document.querySelectorAll('#match-terms-list button').forEach(b => {
+                if (!b.disabled) {
+                    b.className = "w-full text-left p-3.5 rounded-2xl border-2 border-sky-200 bg-sky-50/60 hover:bg-sky-100 font-bold text-slate-800 flex items-center gap-3 transition";
+                }
+            });
+            btn.className = "w-full text-left p-3.5 rounded-2xl border-2 border-sky-600 bg-sky-600 text-white font-bold flex items-center gap-3 shadow-md transition";
+        }
+
+        function selectMatchDef(defTerm) {
+            const fb = document.getElementById('match-feedback');
+            const defBtn = document.getElementById(`mdef-${defTerm}`);
+            if (defBtn.disabled) return;
+
+            if (!selectedTerm) {
+                fb.className = "mb-4 p-3 rounded-2xl font-bold text-sm text-center bg-amber-100 text-amber-900";
+                fb.textContent = "👈 Tap a Science Term on the left first!";
+                fb.classList.remove('hidden');
+                return;
+            }
+
+            if (selectedTerm === defTerm) {
+                // Match!
+                const termBtn = document.getElementById(`mterm-${selectedTerm}`);
+                termBtn.disabled = true;
+                defBtn.disabled = true;
+
+                termBtn.className = "w-full text-left p-3.5 rounded-2xl border-2 border-emerald-400 bg-emerald-100 text-emerald-900 font-bold flex items-center gap-3 opacity-80";
+                defBtn.className = "w-full text-left p-3.5 rounded-2xl border-2 border-emerald-400 bg-emerald-100 text-emerald-900 font-semibold text-xs sm:text-sm opacity-80";
+
+                matchedPairs++;
+                document.getElementById('match-score').textContent = matchedPairs;
+                selectedTerm = null;
+
+                if (matchedPairs === 6) {
+                    fb.className = "mb-4 p-3.5 rounded-2xl font-bold text-sm text-center bg-emerald-200 text-emerald-950";
+                    fb.textContent = "🎉 Woohoo! All 6 definitions matched! Click 'New Round' to practice more words.";
+                } else {
+                    fb.className = "mb-4 p-2.5 rounded-2xl font-bold text-sm text-center bg-emerald-50 text-emerald-800";
+                    fb.textContent = "✅ Great match!";
+                }
+                fb.classList.remove('hidden');
+            } else {
+                fb.className = "mb-4 p-2.5 rounded-2xl font-bold text-sm text-center bg-rose-100 text-rose-800";
+                fb.textContent = "❌ Not a match—try another definition!";
+                fb.classList.remove('hidden');
+            }
+        }
+
+        /* -----------------------------------------------------------
+           5. 6TH GRADE QUICK CHECK QUIZ
+        ----------------------------------------------------------- */
+        const quizQuestions = [
+            {
+                icon: "🦆",
+                q: "A rubber duck is floating in a wave pool. When a wave passes by, what happens to the duck?",
+                options: [
+                    "It rides the wave all the way to the other side of the pool.",
+                    "It bobs UP and DOWN in place because the wave transfers energy, not matter.",
+                    "It sinks to the bottom of the pool.",
+                    "It moves backward against the wave."
+                ],
+                correct: 1,
+                explanation: "Waves transfer ENERGY forward, not matter! Just like the orange particle in our simulator, the duck bobs up and down in place while the energy moves past it."
+            },
+            {
+                icon: "〰️",
+                q: "In a TRANSVERSE wave, how do the particles of the medium move compared to the direction of the wave's energy?",
+                options: [
+                    "Perpendicular (up and down at right angles)",
+                    "Parallel (back and forth in the same direction)",
+                    "In giant circles that travel forward",
+                    "They do not move at all"
+                ],
+                correct: 0,
+                explanation: "In a transverse wave (like shaking a rope), particles move UP and DOWN (perpendicular) while energy travels LEFT to RIGHT."
+            },
+            {
+                icon: "🔊",
+                q: "Sound waves travel through air by pushing air particles back and forth. What kind of wave is a sound wave?",
+                options: [
+                    "Transverse wave",
+                    "Light wave",
+                    "Longitudinal wave",
+                    "Surface ocean wave"
+                ],
+                correct: 2,
+                explanation: "Sound is a longitudinal wave! Air particles bump back and forth (parallel to the energy) creating compressions and rarefactions."
+            },
+            {
+                icon: "🪗",
+                q: "When you push a Slinky forward, the coils bunch tightly together in some spots. What are these squished-together areas called?",
+                options: [
+                    "Troughs",
+                    "Rarefactions",
+                    "Crests",
+                    "Compressions"
+                ],
+                correct: 3,
+                explanation: "Compressions are where particles are squeezed close together! The spread-out spaces between them are called rarefactions."
+            },
+            {
+                icon: "⚡",
+                q: "If you shake a rope with MORE energy to make taller waves, which wave property increases?",
+                options: [
+                    "Amplitude",
+                    "Rarefaction",
+                    "Medium",
+                    "Trough"
+                ],
+                correct: 0,
+                explanation: "Amplitude measures the height of a wave from its rest position. Higher amplitude = more energy!"
+            },
+            {
+                icon: "⛰️",
+                q: "What do we call the highest point (top) and lowest point (bottom) of a transverse wave?",
+                options: [
+                    "Compression and Rarefaction",
+                    "Crest and Trough",
+                    "Amplitude and Frequency",
+                    "Medium and Energy"
+                ],
+                correct: 1,
+                explanation: "The top peak of a transverse wave is the CREST, and the lowest valley is the TROUGH!"
+            }
+        ];
+
+        let currentQIndex = 0;
+        let quizScore = 0;
+        let answeredCurrent = false;
+
+        function renderQuizQuestion() {
+            answeredCurrent = false;
+            const qData = quizQuestions[currentQIndex];
+
+            document.getElementById('quiz-progress-badge').textContent = `Question ${currentQIndex + 1} of ${quizQuestions.length}`;
+            document.getElementById('quiz-progress-bar').style.width = `${((currentQIndex + 1) / quizQuestions.length) * 100}%`;
+            document.getElementById('quiz-visual-cue').textContent = qData.icon;
+            document.getElementById('quiz-question-text').textContent = qData.q;
+
+            const optsContainer = document.getElementById('quiz-options');
+            optsContainer.innerHTML = '';
+
+            const letters = ['A', 'B', 'C', 'D'];
+            qData.options.forEach((optText, idx) => {
+                const btn = document.createElement('button');
+                btn.id = `qopt-${idx}`;
+                btn.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-sky-400 hover:bg-sky-50/60 font-bold text-slate-700 flex items-center gap-3.5 transition";
+                btn.innerHTML = `
+                    <span class="w-8 h-8 rounded-xl bg-slate-100 text-slate-700 font-extrabold flex items-center justify-center shrink-0">${letters[idx]}</span>
+                    <span>${optText}</span>
+                `;
+                btn.onclick = () => selectQuizAnswer(idx);
+                optsContainer.appendChild(btn);
+            });
+
+            document.getElementById('quiz-explanation').classList.add('hidden');
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+        }
+
+        function selectQuizAnswer(selectedIdx) {
+            if (answeredCurrent) return;
+            answeredCurrent = true;
+
+            const qData = quizQuestions[currentQIndex];
+            const isCorrect = (selectedIdx === qData.correct);
+            if (isCorrect) quizScore++;
+
+            // Style all buttons
+            qData.options.forEach((_, idx) => {
+                const btn = document.getElementById(`qopt-${idx}`);
+                btn.disabled = true;
+                if (idx === qData.correct) {
+                    btn.className = "w-full text-left p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-950 font-bold flex items-center gap-3.5";
+                } else if (idx === selectedIdx && !isCorrect) {
+                    btn.className = "w-full text-left p-4 rounded-2xl border-2 border-rose-400 bg-rose-50 text-rose-950 font-bold flex items-center gap-3.5";
+                } else {
+                    btn.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-100 bg-slate-50 text-slate-400 font-semibold flex items-center gap-3.5";
+                }
+            });
+
+            const expBox = document.getElementById('quiz-explanation');
+            expBox.className = isCorrect
+                ? "mt-5 p-4 rounded-2xl border-2 border-emerald-300 bg-emerald-50 text-emerald-900 text-sm leading-relaxed"
+                : "mt-5 p-4 rounded-2xl border-2 border-amber-300 bg-amber-50 text-amber-950 text-sm leading-relaxed";
+
+            expBox.innerHTML = `<strong>${isCorrect ? '🎉 Correct!' : '💡 Good try!'}</strong> ${qData.explanation}`;
+            expBox.classList.remove('hidden');
+
+            const nextBtn = document.getElementById('quiz-next-btn');
+            nextBtn.textContent = (currentQIndex === quizQuestions.length - 1) ? "See My Score 🏆" : "Next Question ➔";
+            nextBtn.classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            currentQIndex++;
+            if (currentQIndex < quizQuestions.length) {
+                renderQuizQuestion();
+            } else {
+                showQuizResults();
+            }
+        }
+
+        function showQuizResults() {
+            document.getElementById('quiz-question-box').classList.add('hidden');
+            const resBox = document.getElementById('quiz-results-box');
+            resBox.classList.remove('hidden');
+
+            document.getElementById('quiz-final-score-text').textContent = `You scored ${quizScore} out of ${quizQuestions.length}!`;
+
+            const trophy = document.getElementById('quiz-trophy');
+            const msg = document.getElementById('quiz-final-message');
+            if (quizScore >= 5) {
+                trophy.textContent = "🏆";
+                msg.textContent = "Wave Scientist Superstar! You mastered how energy moves through transverse and longitudinal waves!";
+            } else if (quizScore >= 3) {
+                trophy.textContent = "🌟";
+                msg.textContent = "Great effort! Review the Wave Simulator or Flashcards and try again to get 6/6!";
+            } else {
+                trophy.textContent = "🔬";
+                msg.textContent = "Nice start! Head back to Tab 1 (Wave Simulator) to watch the orange particle in action, then retake the quiz!";
+            }
+        }
+
+        function restartQuiz() {
+            currentQIndex = 0;
+            quizScore = 0;
+            document.getElementById('quiz-results-box').classList.add('hidden');
+            document.getElementById('quiz-question-box').classList.remove('hidden');
+            renderQuizQuestion();
+        }
+
+        /* -----------------------------------------------------------
+           6. INITIALIZATION ON WINDOW LOAD
+        ----------------------------------------------------------- */
+        window.addEventListener('resize', () => {
+            resizeCanvases();
+            drawOnceIfPaused();
+        });
+
+        window.onload = function () {
+            resizeCanvases();
+            updateSimParams();
+            initVenn();
+            initFlashcards();
+            renderQuizQuestion();
+            animateLoop();
+        };
+    </script>
+
+</body></html>
